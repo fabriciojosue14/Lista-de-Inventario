@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tabla de registro</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+  <div class="contenedor">
+
+    <h1>Registro de Estudiantes</h1>
+
+    <div class="formulario">
+
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre">
+
+      <label for="cuenta">Cuenta:</label>
+      <input type="text" id="cuenta">
+
+      <label for="carrera">Carrera:</label>
+      <input type="text" id="carrera">
+
+      <button id="btnAgregar">Agregar</button>
+
+      <p id="mensajeError"></p>
+
+    </div>
+
+    <h2>Listado de Estudiantes</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>No.</th>
+          <th>Nombre</th>
+          <th>Cuenta</th>
+          <th>Carrera</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+
+      <tbody id="tablaEstudiantes">
+      </tbody>
+    </table>
+
+    <button id="btnReportePDF" class="btnReportePDF">
+      Generar reporte PDF
+    </button>
+
+  </div>
+
+  <script src="./renderer.js"></script>
+</body>
+</html>

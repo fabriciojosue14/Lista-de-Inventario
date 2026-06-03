@@ -1,0 +1,126 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #eeeeee;
+}
+
+.contenedor {
+  width: 800px;
+  margin: 40px auto;
+  padding: 25px;
+  background-color: white;
+  border: 2px solid black;
+}
+
+h1, h2 {
+  text-align: center;
+}
+
+.formulario {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+label {
+  font-size: 18px;
+}
+
+input {
+  padding: 8px;
+  font-size: 16px;
+}
+
+button {
+  grid-column: 1 / 3;
+  width: 180px;
+  margin: 10px auto;
+  padding: 10px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+#mensajeError {
+  grid-column: 1 / 3;
+  margin: 0;
+  color: #d9534f;
+  font-weight: bold;
+  text-align: center;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th {
+  background-color: #1f3c88;
+  color: white;
+  padding: 10px;
+  border: 1px solid black;
+}
+
+td {
+  padding: 10px;
+  border: 1px solid black;
+  text-align: center;
+}
+
+td button {
+  grid-column: auto;
+  width: auto;
+  margin: 3px;
+  padding: 6px 10px;
+  font-size: 14px;
+}
+
+.btnEditar {
+  background-color: #f0ad4e;
+  border: 1px solid #b87922;
+}
+
+.btnEliminar {
+  background-color: #d9534f;
+  border: 1px solid #a52824;
+  color: white;
+}
+
+.textoConfirmacion {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.btnConfirmarEliminar {
+  background-color: #d9534f;
+  border: 1px solid #a52824;
+  color: white;
+}
+
+.btnCancelarEliminar {
+  background-color: #eeeeee;
+  border: 1px solid #777777;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.btnReportePDF {
+  display: block;
+  width: 240px;
+  margin: 20px auto 0 auto;
+  padding: 12px;
+  background-color: #1f3c88;
+  color: white;
+  border: 1px solid #0f2458;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btnReportePDF:hover {
+  background-color: #162d66;
+}
